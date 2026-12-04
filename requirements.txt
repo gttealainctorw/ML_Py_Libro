@@ -1,0 +1,11 @@
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+scipy>=1.11
+scikit-learn>=1.6
+joblib>=1.3
+jupyterlab>=4.0
+# solo para reconstruir los cuadernos desde fuentes/
+nbformat>=5.9
+nbclient>=0.10
+ipykernel>=6.29
