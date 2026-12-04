@@ -10,7 +10,11 @@ Este repositorio es un **libro completo de aprendizaje automático** (*machine l
 * **casos de estudio con datos reales** (casas de Saratoga, pingüinos, vinos, cáncer de mama, billetes falsos, disparos de cañón, municipios de México…);
 * un **resumen** y **ejercicios con respuestas sugeridas** al final de cada capítulo.
 
-Está organizado al estilo de un libro de texto. Su continuación natural es el libro de **aprendizaje profundo** ([DL_Py_Libro](https://github.com/gttealainctorw/DL_Py_Libro)).
+Está organizado al estilo de un libro de texto y es el primero de una serie de tres:
+
+1. **ML_Py_Libro** (este): aprendizaje automático con scikit-learn.
+2. [DL_Py_Libro](https://github.com/gttealainctorw/DL_Py_Libro): aprendizaje profundo con Keras y TensorFlow.
+3. [LLM_Py_Libro](https://github.com/gttealainctorw/LLM_Py_Libro): modelos de lenguaje y Transformers, hasta un mini-GPT entrenado desde cero.
 
 ## Índice
 
